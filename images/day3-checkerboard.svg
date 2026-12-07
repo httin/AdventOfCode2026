@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="490" viewBox="0 0 640 490" role="img" aria-labelledby="t d">
+  <title id="t">Why both ends of a diagonal have the same color</title>
+  <desc id="d">A checkerboard grid where a cell is light when r + c is even and dark when r + c is odd. A tilted square has corners P1, P3, P2, P4. Going from P1 to P2 along side s and then along s turned 90 degrees changes r + c by an even number, so P1 and P2 are both on light cells.</desc>
+  <defs>
+    <style>
+      .title { font: 600 16px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #e8eaed; }
+      .m { font: 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .halo { paint-order: stroke; stroke: #1e1f22; stroke-width: 4px; stroke-linejoin: round; }
+    </style>
+    <pattern id="board" x="124" y="70" width="112" height="112" patternUnits="userSpaceOnUse">
+      <rect width="112" height="112" fill="#2a2b2f"/>
+      <rect width="56" height="56" fill="#45484d"/>
+      <rect x="56" y="56" width="56" height="56" fill="#45484d"/>
+    </pattern>
+    <marker id="h-blue" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#8ab4f8"/></marker>
+    <marker id="h-green" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#81c995"/></marker>
+    <marker id="h-purple" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#c58af9"/></marker>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="639" height="489" rx="16" fill="#1e1f22" stroke="#3c4043"/>
+  <text class="title" x="24" y="36">Why both ends of a diagonal have the same color</text>
+
+  <!-- Grid: cell (r, c) is light when r + c is even -->
+  <rect x="124" y="70" width="392" height="392" fill="url(#board)"/>
+  <text class="m" x="124" y="62" fill="#9aa0a6">c →</text>
+  <text class="m" x="116" y="90" text-anchor="end" fill="#9aa0a6">r ↓</text>
+
+  <rect x="532" y="80" width="14" height="14" rx="2" fill="#45484d"/>
+  <text class="m" x="552" y="92" fill="#9aa0a6">r+c even</text>
+  <rect x="532" y="104" width="14" height="14" rx="2" fill="#2a2b2f" stroke="#5f6368"/>
+  <text class="m" x="552" y="116" fill="#9aa0a6">r+c odd</text>
+
+  <!-- The square -->
+  <polygon points="208,266 320,210 376,322 264,378" fill="none" stroke="#9aa0a6" stroke-opacity="0.8" stroke-dasharray="6 5"/>
+
+  <!-- P1 to P2 in two moves: side s, then s turned 90° -->
+  <line x1="215.2" y1="262.4" x2="312.8" y2="213.6" stroke="#8ab4f8" stroke-width="2.5" marker-end="url(#h-blue)"/>
+  <line x1="323.6" y1="217.2" x2="372.4" y2="314.8" stroke="#81c995" stroke-width="2.5" marker-end="url(#h-green)"/>
+  <line x1="215.6" y1="268.5" x2="368.4" y2="319.5" stroke="#c58af9" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#h-purple)"/>
+
+  <text class="m halo" x="256" y="226" text-anchor="end" fill="#8ab4f8">s = (p, q)</text>
+  <text class="m halo" x="360" y="258" fill="#81c995">s turned 90°</text>
+  <text class="m halo" x="290" y="322" text-anchor="middle" fill="#c58af9">diagonal</text>
+
+  <!-- Corners -->
+  <circle cx="208" cy="266" r="6" fill="#c58af9"/>
+  <circle cx="376" cy="322" r="6" fill="#c58af9"/>
+  <circle cx="320" cy="210" r="5.5" fill="#1e1f22" stroke="#e8eaed" stroke-width="1.5"/>
+  <circle cx="264" cy="378" r="5.5" fill="#1e1f22" stroke="#e8eaed" stroke-width="1.5"/>
+
+  <text class="m halo" x="194" y="271" text-anchor="end" fill="#e8eaed">P1</text>
+  <text class="m halo" x="390" y="327" fill="#e8eaed">P2</text>
+  <text class="m halo" x="330" y="204" fill="#e8eaed">P3</text>
+  <text class="m halo" x="250" y="392" text-anchor="end" fill="#e8eaed">P4</text>
+</svg>

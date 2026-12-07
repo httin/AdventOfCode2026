@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="476" viewBox="0 0 640 476" role="img" aria-labelledby="t d">
+  <title id="t">Turning a vector v = (a, b) around O</title>
+  <desc id="d">The vector v = (a, b) and its turns: +90 degrees gives (-b, a), -90 degrees gives (b, -a), 180 degrees gives (-a, -b). Each turned vector carries a copy of the right triangle with legs a and b, turned with it.</desc>
+  <defs>
+    <style>
+      .title { font: 600 16px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #e8eaed; }
+      .m { font: 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .leg { font: italic 600 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+    <marker id="h-ax" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#9aa0a6"/></marker>
+    <marker id="h-blue" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#8ab4f8"/></marker>
+    <marker id="h-green" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#81c995"/></marker>
+    <marker id="h-yellow" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#fdd663"/></marker>
+    <marker id="h-purple" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#c58af9"/></marker>
+    <marker id="s-green" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#81c995"/></marker>
+    <marker id="s-yellow" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#fdd663"/></marker>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="639" height="475" rx="16" fill="#1e1f22" stroke="#3c4043"/>
+  <text class="title" x="24" y="36">Turning a vector v = (a, b) around O</text>
+
+  <!-- All turned vectors have the same length as v, so their tips sit on this circle -->
+  <circle cx="320" cy="240" r="170" fill="none" stroke="#5f6368" stroke-dasharray="4 5"/>
+
+  <!-- Axes -->
+  <line x1="90" y1="240" x2="568" y2="240" stroke="#9aa0a6" stroke-width="1.2" marker-end="url(#h-ax)"/>
+  <line x1="320" y1="452" x2="320" y2="52" stroke="#9aa0a6" stroke-width="1.2" marker-end="url(#h-ax)"/>
+  <text class="m" x="578" y="245" fill="#9aa0a6">x</text>
+  <text class="m" x="330" y="58" fill="#9aa0a6">y</text>
+  <text class="m" x="312" y="257" text-anchor="end" fill="#9aa0a6">O</text>
+
+  <!-- Right triangles: the blue one, and the same triangle turned with each vector -->
+  <polygon points="320,240 470,240 470,160" fill="#8ab4f8" fill-opacity="0.14" stroke="#8ab4f8" stroke-opacity="0.6" stroke-dasharray="3 4"/>
+  <polygon points="320,240 320,90 240,90" fill="#81c995" fill-opacity="0.14" stroke="#81c995" stroke-opacity="0.6" stroke-dasharray="3 4"/>
+  <polygon points="320,240 320,390 400,390" fill="#fdd663" fill-opacity="0.12" stroke="#fdd663" stroke-opacity="0.6" stroke-dasharray="3 4"/>
+  <polygon points="320,240 170,240 170,320" fill="#c58af9" fill-opacity="0.14" stroke="#c58af9" stroke-opacity="0.6" stroke-dasharray="3 4"/>
+
+  <!-- Leg lengths -->
+  <text class="leg" x="420" y="234" text-anchor="middle" fill="#8ab4f8">a</text>
+  <text class="leg" x="462" y="205" text-anchor="end" fill="#8ab4f8">b</text>
+  <text class="leg" x="312" y="150" text-anchor="end" fill="#81c995">a</text>
+  <text class="leg" x="280" y="106" text-anchor="middle" fill="#81c995">b</text>
+  <text class="leg" x="328" y="330" fill="#fdd663">a</text>
+  <text class="leg" x="360" y="382" text-anchor="middle" fill="#fdd663">b</text>
+  <text class="leg" x="230" y="254" text-anchor="middle" fill="#c58af9">a</text>
+  <text class="leg" x="180" y="290" fill="#c58af9">b</text>
+
+  <!-- Turn arcs -->
+  <path d="M 359.7 218.8 A 45 45 0 0 0 298.8 200.3" fill="none" stroke="#81c995" stroke-width="1.5" marker-end="url(#s-green)"/>
+  <text class="m" x="340" y="186" text-anchor="middle" fill="#81c995">+90°</text>
+  <path d="M 350.9 223.5 A 35 35 0 0 1 336.5 270.9" fill="none" stroke="#fdd663" stroke-width="1.5" marker-end="url(#s-yellow)"/>
+  <text class="m" x="372" y="266" text-anchor="middle" fill="#fdd663">−90°</text>
+
+  <!-- Right-angle marks at O -->
+  <polyline points="328.8,235.3 324.1,226.5 315.3,231.2" fill="none" stroke="#e8eaed" stroke-opacity="0.7"/>
+  <polyline points="328.8,235.3 333.5,244.1 324.7,248.8" fill="none" stroke="#e8eaed" stroke-opacity="0.7"/>
+
+  <!-- Vectors -->
+  <line x1="320" y1="240" x2="470" y2="160" stroke="#8ab4f8" stroke-width="2.5" marker-end="url(#h-blue)"/>
+  <line x1="320" y1="240" x2="240" y2="90" stroke="#81c995" stroke-width="2.5" marker-end="url(#h-green)"/>
+  <line x1="320" y1="240" x2="400" y2="390" stroke="#fdd663" stroke-width="2.5" marker-end="url(#h-yellow)"/>
+  <line x1="320" y1="240" x2="170" y2="320" stroke="#c58af9" stroke-width="2.5" marker-end="url(#h-purple)"/>
+
+  <!-- Vector names -->
+  <text class="m" x="480" y="156" fill="#8ab4f8">v = (a, b)</text>
+  <text class="m" x="232" y="84" text-anchor="end" fill="#81c995">R(+90°) = (−b, a)</text>
+  <text class="m" x="410" y="408" fill="#fdd663">R(−90°) = (b, −a)</text>
+  <text class="m" x="162" y="338" text-anchor="end" fill="#c58af9">R(180°) = (−a, −b)</text>
+</svg>

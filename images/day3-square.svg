@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="410" viewBox="0 0 640 410" role="img" aria-labelledby="t d">
+  <title id="t">One diagonal gives the other two corners</title>
+  <desc id="d">A tilted square. The known diagonal P1 P2 crosses the other diagonal at the middle point M. The half diagonal h = (a, b) goes from M to P2. Turning h by +90 degrees gives (-b, a), which goes from M to P3. Turning h by -90 degrees gives (b, -a), which goes from M to P4.</desc>
+  <defs>
+    <style>
+      .title { font: 600 16px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #e8eaed; }
+      .m { font: 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .leg { font: italic 600 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+    <marker id="h-blue" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#8ab4f8"/></marker>
+    <marker id="h-green" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#81c995"/></marker>
+    <marker id="h-yellow" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#fdd663"/></marker>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="639" height="409" rx="16" fill="#1e1f22" stroke="#3c4043"/>
+  <text class="title" x="24" y="36">One diagonal gives the other two corners</text>
+
+  <!-- The square -->
+  <polygon points="190,290 260,100 450,170 380,360" fill="#e8eaed" fill-opacity="0.03" stroke="#9aa0a6" stroke-opacity="0.7" stroke-dasharray="6 5"/>
+
+  <!-- Same right triangles as Figure 1: h, and h turned by +90° and -90° -->
+  <polygon points="320,230 450,230 450,170" fill="#8ab4f8" fill-opacity="0.12"/>
+  <polygon points="320,230 320,100 260,100" fill="#81c995" fill-opacity="0.12"/>
+  <polygon points="320,230 320,360 380,360" fill="#fdd663" fill-opacity="0.10"/>
+  <text class="leg" x="400" y="224" text-anchor="middle" fill="#8ab4f8">a</text>
+  <text class="leg" x="442" y="205" text-anchor="end" fill="#8ab4f8">b</text>
+  <text class="leg" x="312" y="150" text-anchor="end" fill="#81c995">a</text>
+  <text class="leg" x="290" y="116" text-anchor="middle" fill="#81c995">b</text>
+  <text class="leg" x="328" y="300" fill="#fdd663">a</text>
+  <text class="leg" x="350" y="352" text-anchor="middle" fill="#fdd663">b</text>
+
+  <!-- Half diagonals from M -->
+  <line x1="320" y1="230" x2="197.3" y2="286.6" stroke="#8ab4f8" stroke-width="2" stroke-dasharray="6 4" stroke-opacity="0.8"/>
+  <line x1="320" y1="230" x2="442.7" y2="173.4" stroke="#8ab4f8" stroke-width="2.5" marker-end="url(#h-blue)"/>
+  <line x1="320" y1="230" x2="263.4" y2="107.3" stroke="#81c995" stroke-width="2.5" marker-end="url(#h-green)"/>
+  <line x1="320" y1="230" x2="376.6" y2="352.7" stroke="#fdd663" stroke-width="2.5" marker-end="url(#h-yellow)"/>
+  <polyline points="330.9,225.0 325.9,214.1 315.0,219.1" fill="none" stroke="#e8eaed" stroke-opacity="0.7"/>
+
+  <text class="m" x="360" y="182" text-anchor="middle" fill="#8ab4f8">h = (a, b)</text>
+  <text class="m" x="252" y="254" text-anchor="middle" fill="#8ab4f8" fill-opacity="0.85">−h</text>
+
+  <!-- Corners: P1 and P2 are known, P3 and P4 must be checked -->
+  <circle cx="190" cy="290" r="6" fill="#8ab4f8"/>
+  <circle cx="450" cy="170" r="6" fill="#8ab4f8"/>
+  <circle cx="260" cy="100" r="6.5" fill="#1e1f22" stroke="#81c995" stroke-width="2"/>
+  <circle cx="380" cy="360" r="6.5" fill="#1e1f22" stroke="#fdd663" stroke-width="2"/>
+  <circle cx="320" cy="230" r="3.5" fill="#e8eaed"/>
+
+  <text class="m" x="180" y="314" text-anchor="end" fill="#8ab4f8">P1 = (r1, c1)</text>
+  <text class="m" x="462" y="166" fill="#8ab4f8">P2 = (r2, c2)</text>
+  <text class="m" x="248" y="94" text-anchor="end" fill="#81c995">P3 = M + (−b, a)</text>
+  <text class="m" x="392" y="380" fill="#fdd663">P4 = M + (b, −a)</text>
+  <text class="m" x="304" y="222" text-anchor="end" fill="#e8eaed">M</text>
+</svg>
