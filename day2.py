@@ -1,7 +1,6 @@
 #!/run/current-system/sw/bin/python3
 
 from pathlib import Path
-from collections import Counter
 
 COLORS = "roygbv"
 POS = {c: i for i, c in enumerate(COLORS)}
